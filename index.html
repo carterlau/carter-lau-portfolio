@@ -112,6 +112,24 @@ body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;fon
 .pl-icon{width:36px;height:36px;background:var(--red);border-radius:4px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;flex-shrink:0}
 .pl-name{font-weight:600;font-size:14px}
 .pl-count{font-size:12px;color:var(--muted)}
+.li-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:24px;margin-bottom:36px}
+.li-card{background:var(--white);border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.li-card iframe{width:100%;height:600px;border:none;display:block;background:#f4f4f4}
+.li-card-info{padding:14px 16px}
+.li-card-info .vtitle{font-weight:600;font-size:14px;margin-bottom:2px}
+.li-card-info .vmeta{font-size:12px;color:var(--muted);margin-bottom:6px}
+.li-card-info .vrole{font-size:12px;color:var(--red);font-weight:600;margin-bottom:8px}
+.li-card-info .vdesc{font-size:13px;color:var(--text,#333);line-height:1.5}
+@media(max-width:768px){.li-card iframe{height:520px}}
+.ig-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;margin-bottom:36px}
+.ig-card{background:var(--white);border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.ig-card .ig-embed-wrap{display:flex;justify-content:center;background:#fafafa;min-height:400px}
+.ig-card .ig-embed-wrap iframe{max-width:100%!important}
+.ig-card-info{padding:14px 16px}
+.ig-card-info .vtitle{font-weight:600;font-size:14px;margin-bottom:2px}
+.ig-card-info .vmeta{font-size:12px;color:var(--muted);margin-bottom:6px}
+.ig-card-info .vrole{font-size:12px;color:var(--red);font-weight:600;margin-bottom:8px}
+.ig-card-info .vdesc{font-size:13px;color:var(--text,#333);line-height:1.5}
 
 /* ── ABOUT TAB ── */
 .about-wrap{display:grid;grid-template-columns:1fr 340px;gap:32px}
@@ -209,6 +227,8 @@ body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;fon
     <button class="tab" onclick="showTab('watcher',this)">Watcher</button>
     <button class="tab" onclick="showTab('cut',this)">Cut</button>
     <button class="tab" onclick="showTab('nfl',this)">NFL Media</button>
+    <button class="tab" onclick="showTab('lakers',this)">Lakers</button>
+    <button class="tab" onclick="showTab('social',this)">Social Media</button>
     <button class="tab" onclick="showTab('independent',this)">Independent</button>
     <button class="tab" onclick="showTab('about',this)">About</button>
   </div>
@@ -373,7 +393,7 @@ body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;fon
   <!-- Independent -->
   <div class="sec-hdr" style="margin-top:28px">
     <span class="sec-title">Independent</span>
-    <a class="sec-sub" onclick="showTab('independent',document.querySelectorAll('.tab')[5])">View all →</a>
+    <a class="sec-sub" onclick="showTab('independent',document.querySelectorAll('.tab')[7])">View all →</a>
   </div>
   <div class="video-grid" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr))">
     <a class="vcard" href="https://www.youtube.com/watch?v=poRZ5lwCML0" target="_blank" rel="noopener">
@@ -696,6 +716,141 @@ body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;fon
 
 </div>
 </div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- LAKERS TAB -->
+<!-- ═══════════════════════════════════════ -->
+<div id="tab-lakers" class="page">
+<div class="main">
+
+  <div class="playlist-hdr">
+    <div class="pl-icon">▶</div>
+    <div><div class="pl-name">LA Lakers</div><div class="pl-count">4 credits · Preseason Open 25-26, 4th Quarter Pump Playoffs 25-26, Tip-off Video, Christmas Open 25-26 · Producer / Editor</div></div>
+  </div>
+
+  <div class="li-grid">
+    <div class="li-card">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7386134934857510912" height="600" width="504" frameborder="0" allowfullscreen title="Preseason Open 25-26 — LA Lakers"></iframe>
+      <div class="li-card-info">
+        <div class="vtitle">Preseason Open 25-26</div>
+        <div class="vmeta">LA Lakers</div>
+        <div class="vrole">Producer / Editor</div>
+        <div class="vdesc">Story of the offseason and first look at the new squad heading into preseason.</div>
+      </div>
+    </div>
+    <div class="li-card">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7453240939562655744" height="600" width="504" frameborder="0" allowfullscreen title="4th Quarter Pump Playoffs 25-26 — LA Lakers"></iframe>
+      <div class="li-card-info">
+        <div class="vtitle">4th Quarter Pump — Playoffs 25-26</div>
+        <div class="vmeta">LA Lakers</div>
+        <div class="vrole">Producer / Assistant Editor</div>
+        <div class="vdesc">Hype moment to pump up fans before the start of the 4th quarter during all home playoff games.</div>
+      </div>
+    </div>
+    <div class="li-card">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7457089154473185280" height="600" width="504" frameborder="0" allowfullscreen title="Tip-off Video — LA Lakers"></iframe>
+      <div class="li-card-info">
+        <div class="vtitle">Tip-off Video</div>
+        <div class="vmeta">LA Lakers</div>
+        <div class="vrole">Editor</div>
+        <div class="vdesc">Editor on all tip-off videos; created new matchup-specific logo background looks for every home matchup.</div>
+      </div>
+    </div>
+    <div class="li-card">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7410471897068388352" height="600" width="504" frameborder="0" allowfullscreen title="Christmas Open 25-26 — LA Lakers"></iframe>
+      <div class="li-card-info">
+        <div class="vtitle">Christmas Open 25-26</div>
+        <div class="vmeta">LA Lakers</div>
+        <div class="vrole">Producer / Editor</div>
+        <div class="vdesc">Created a rhythmic edit with snow FX for the Christmas game open.</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SOCIAL MEDIA TAB -->
+<!-- ═══════════════════════════════════════ -->
+<div id="tab-social" class="page">
+<div class="main">
+
+  <div class="playlist-hdr">
+    <div class="pl-icon">▶</div>
+    <div><div class="pl-name">Social Media — Brand & Product Reels</div><div class="pl-count">7 credits · Instagram Reels produced/edited for outside brands & businesses</div></div>
+  </div>
+
+  <div class="ig-grid">
+    <div class="ig-card">
+      <div class="ig-embed-wrap">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/C-8EtqDvNLZ/" data-instgrm-version="14"></blockquote>
+      </div>
+      <div class="ig-card-info">
+        <div class="vtitle">Industry Secret</div>
+        <div class="vrole">Content Strategy / Producer</div>
+      </div>
+    </div>
+    <div class="ig-card">
+      <div class="ig-embed-wrap">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DbmQNxXRc8B/" data-instgrm-version="14"></blockquote>
+      </div>
+      <div class="ig-card-info">
+        <div class="vtitle">Some Dogs Dine</div>
+        <div class="vrole">Producer / Editor</div>
+        <div class="vdesc">Product ad mini-commercial for the launch of The Silk Dog.</div>
+      </div>
+    </div>
+    <div class="ig-card">
+      <div class="ig-embed-wrap">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/C-p5KatJiKz/" data-instgrm-version="14"></blockquote>
+      </div>
+      <div class="ig-card-info">
+        <div class="vtitle">Art of a Michelin Guide Ramen Bowl</div>
+        <div class="vrole">Producer / Editor</div>
+      </div>
+    </div>
+    <div class="ig-card">
+      <div class="ig-embed-wrap">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/C_ik79Nv_VH/" data-instgrm-version="14"></blockquote>
+      </div>
+      <div class="ig-card-info">
+        <div class="vtitle">It Takes a Village</div>
+        <div class="vrole">Producer / Editor</div>
+      </div>
+    </div>
+    <div class="ig-card">
+      <div class="ig-embed-wrap">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DAEspwqSEew/" data-instgrm-version="14"></blockquote>
+      </div>
+      <div class="ig-card-info">
+        <div class="vtitle">Shohei Promo Recap</div>
+        <div class="vrole">Producer / Editor</div>
+      </div>
+    </div>
+    <div class="ig-card">
+      <div class="ig-embed-wrap">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Boab7PPBNSK/" data-instgrm-version="14"></blockquote>
+      </div>
+      <div class="ig-card-info">
+        <div class="vtitle">Monster Energy Ambassador Edit</div>
+        <div class="vrole">Producer / Shooter</div>
+      </div>
+    </div>
+    <div class="ig-card">
+      <div class="ig-embed-wrap">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/BsHgl9dHdYH/" data-instgrm-version="14"></blockquote>
+      </div>
+      <div class="ig-card-info">
+        <div class="vtitle">Kinetic Kingdom Commercial</div>
+        <div class="vrole">Producer / Shooter</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+<script async src="//www.instagram.com/embed.js"></script>
 
 <!-- ═══════════════════════════════════════ -->
 <!-- INDEPENDENT TAB -->
